@@ -2,7 +2,7 @@
 
 Zenodo: [doi:10.5281/zenodo.24446247](https://doi.org/10.5281/zenodo.24446247) (all versions).
 
-`main.tex` and `main.pdf` are the paper.
+`main.tex` and [`main.pdf`](main.pdf) are the paper.
 
 `check_min_index.py` checks the quadratic-form identity and the length inequality of the paper on random inputs,
 compares the index of random graphs B_L (L balanced) built from cubic multigraphs with the bound, tabulates the bound
